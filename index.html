@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЦБС «Фортуна» — Учебный центр БПЛА и FPV в Ростове-на-Дону</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,700;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-row">
+      <div class="masthead-left">
+        <span class="mono-tag">РОСТОВ-НА-ДОНУ · УЛ. МАДОЯНА, 86</span>
+        <a href="#top" class="site-title">ЦБС «Фортуна»</a>
+      </div>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="#syllabus">Программы</a>
+        <a href="#process">Методика</a>
+        <a href="#enroll">Запись</a>
+        <a href="#requisites">Реквизиты</a>
+      </nav>
+      <a href="tel:+79001329336" class="phone-link">+7 (900) 132-93-36</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="intro">
+      <div class="container">
+        <div class="intro-kicker mono-tag">ЦЕНТР БЕСПИЛОТНЫХ СИСТЕМ · ОЧНОЕ ОБУЧЕНИЕ</div>
+        <h1>Школа пилотирования БПЛА и FPV-дронов для детей и взрослых</h1>
+        <div class="intro-columns">
+          <p class="intro-text">
+            Практическая подготовка операторов в Ростове-на-Дону под руководством инструкторов. Обучаем с нуля: сначала ставим моторику на лётных симуляторах и микродронах в зале, затем выезжаем на открытый полигон.
+          </p>
+          <div class="intro-actions">
+            <a href="#enroll" class="btn btn-solid">Записаться в группу</a>
+            <a href="#syllabus" class="btn btn-ghost">Смотреть учебный план</a>
+          </div>
+        </div>
+
+        <div class="facts-strip">
+          <div class="fact-cell">
+            <span class="mono-tag">АДРЕС</span>
+            <strong>ул. Мадояна, д. 86</strong>
+          </div>
+          <div class="fact-cell">
+            <span class="mono-tag">ФОРМАТ</span>
+            <strong>Симулятор, зал, полигон</strong>
+          </div>
+          <div class="fact-cell">
+            <span class="mono-tag">РУКОВОДИТЕЛЬ</span>
+            <strong>Приходько В. А.</strong>
+          </div>
+          <div class="fact-cell">
+            <span class="mono-tag">ОРГАНИЗАЦИЯ</span>
+            <strong>ООО «ЦБС „ФОРТУНА“»</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="syllabus" class="section-syllabus">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono-tag">УЧЕБНЫЙ ПЛАН</span>
+          <h2>Направления подготовки</h2>
+          <p>Нажмите на интересующий курс, чтобы посмотреть программу и перенести его в бланк записи.</p>
+        </div>
+
+        <div class="accordion" id="program-accordion">
+          <article class="acc-item open">
+            <button type="button" class="acc-trigger" aria-expanded="true">
+              <span class="acc-num">01</span>
+              <span class="acc-title">Оператор FPV-дрона (базовый курс)</span>
+              <span class="acc-meta">Для взрослых · с нуля</span>
+              <span class="acc-toggle" aria-hidden="true">−</span>
+            </button>
+            <div class="acc-panel">
+              <p>Полный цикл освоения FPV-пилотирования: от настройки пульта и отработки базовых маневров на компьютере до уверенных полётов в очках на полигоне.</p>
+              <div class="acc-footer">
+                <span class="mono-tag">ЭТАПЫ: СИМУЛЯТОР · МИКРОДРОНЫ · ПОЛИГОН</span>
+                <button type="button" class="btn btn-small select-course" data-course="Оператор FPV-дрона (базовый курс)">Выбрать курс</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="acc-num">02</span>
+              <span class="acc-title">Пилотирование коммерческих БПЛА</span>
+              <span class="acc-meta">Взрослые · практика</span>
+              <span class="acc-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" hidden>
+              <p>Подготовка к работе с мультироторными системами: предполётная проверка, режимы стабилизации, построение маршрута и соблюдение регламентов безопасности.</p>
+              <div class="acc-footer">
+                <span class="mono-tag">ЭТАПЫ: ТЕОРИЯ · ПРАКТИКА · ЗАЧЁТ</span>
+                <button type="button" class="btn btn-small select-course" data-course="Пилотирование коммерческих БПЛА">Выбрать курс</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="acc-num">03</span>
+              <span class="acc-title">Школа пилотирования для детей и подростков</span>
+              <span class="acc-meta">Доп. образование · группы</span>
+              <span class="acc-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" hidden>
+              <p>Очные занятия в небольших группах: знакомство с устройством беспилотников, основы электроники и аэродинамики, безопасные полёты на микродронах в помещении.</p>
+              <div class="acc-footer">
+                <span class="mono-tag">ФОРМАТ: ЗАЛ С МИКРОДРОНАМИ · НАСТАВНИК</span>
+                <button type="button" class="btn btn-small select-course" data-course="Школа пилотирования для детей и подростков">Выбрать курс</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span class="acc-num">04</span>
+              <span class="acc-title">Переподготовка, повышение квалификации и инструкторский курс</span>
+              <span class="acc-meta">Специалисты · профобучение</span>
+              <span class="acc-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" hidden>
+              <p>Программы профессионального обучения для действующих операторов и будущих преподавателей: сложные сценарии пилотирования, обслуживание техники и методика обучения.</p>
+              <div class="acc-footer">
+                <span class="mono-tag">ФОРМАТ: ИНТЕНСИВ · ПОЛИГОН · МЕТОДИКА</span>
+                <button type="button" class="btn btn-small select-course" data-course="Переподготовка и инструкторский курс">Выбрать курс</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section-process">
+      <div class="container">
+        <div class="section-header light-text">
+          <span class="mono-tag">МЕТОДИКА ЦЕНТРА</span>
+          <h2>Как устроен учебный процесс</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-step">
+            <div class="step-index">01</div>
+            <h3>Консультация и подбор группы</h3>
+            <p>Определяем ваш текущий уровень и возрастную группу, согласовываем удобное расписание на ул. Мадояна, 86.</p>
+          </div>
+          <div class="timeline-step">
+            <div class="step-index">02</div>
+            <h3>Тренажёр и настройка аппаратуры</h3>
+            <p>Отрабатываете базовые движения стиками на симуляторе без риска повредить настоящий аппарат.</p>
+          </div>
+          <div class="timeline-step">
+            <div class="step-index">03</div>
+            <h3>Зал с микродронами</h3>
+            <p>Переходите к живому управлению в помещении: взлёт, зависание, удержание высоты и прохождение ворот.</p>
+          </div>
+          <div class="timeline-step">
+            <div class="step-index">04</div>
+            <h3>Выезд на полигон</h3>
+            <p>Закрепляете навыки на полноразмерных дронах на открытой площадке под контролем инструктора.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="enroll" class="section-enroll">
+      <div class="container enroll-grid">
+        <div class="form-sheet">
+          <div class="mono-tag">БЛАНК ЗАПИСИ КУРСАНТА</div>
+          <h2>Запись на очное обучение</h2>
+          <p class="sheet-note">Заполните поля анкеты — система сформирует готовый текст заявки для отправки на почту центра или звонка.</p>
+
+          <form id="enroll-form" novalidate>
+            <div class="audience-switch" role="group" aria-label="Категория слушателя">
+              <button type="button" class="seg-btn active" data-audience="Взрослый">Взрослый</button>
+              <button type="button" class="seg-btn" data-audience="Ребёнок / подросток">Ребёнок / подросток</button>
+              <button type="button" class="seg-btn" data-audience="Специалист">Специалист</button>
+            </div>
+
+            <div class="sheet-row">
+              <label for="student-name">Имя (ученика или родителя)</label>
+              <input id="student-name" type="text" placeholder="Например, Дмитрий" required>
+            </div>
+            <div class="sheet-row">
+              <label for="student-phone">Контактный телефон</label>
+              <input id="student-phone" type="tel" placeholder="+7 (900) 000-00-00" required>
+            </div>
+            <div class="sheet-row">
+              <label for="student-course">Интересующий курс</label>
+              <input id="student-course" type="text" placeholder="Оператор FPV-дрона (базовый курс)" required>
+            </div>
+            <div class="sheet-row">
+              <label for="student-comment">Опыт и удобное время (необязательно)</label>
+              <input id="student-comment" type="text" placeholder="С нуля, удобнее по выходным">
+            </div>
+
+            <div class="sheet-check">
+              <input type="checkbox" id="consent-box" checked required>
+              <label for="consent-box">
+                Согласен с <button type="button" class="text-link" data-modal="privacy-modal">политикой обработки данных</button> и <button type="button" class="text-link" data-modal="offer-modal">условиями записи</button>.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-solid full-width">Подготовить заявку</button>
+          </form>
+
+          <div id="result-box" class="result-box" hidden>
+            <div class="mono-tag">ЗАЯВКА СФОРМИРОВАНА</div>
+            <pre id="result-text" class="result-text"></pre>
+            <div class="result-buttons">
+              <a id="mail-btn" href="#" class="btn btn-solid">Отправить на kobugaenko@mail.ru</a>
+              <button type="button" id="copy-btn" class="btn btn-ghost">Скопировать</button>
+            </div>
+            <p id="copy-msg" class="copy-msg" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <aside class="location-sheet">
+          <div class="mono-tag">КОНТАКТЫ И АДРЕС</div>
+          <h2>Где проходят занятия</h2>
+          <dl class="info-table">
+            <div>
+              <dt>Адрес</dt>
+              <dd>344041, г. Ростов-на-Дону, ул. Мадояна, д. 86</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+79001329336">+7 (900) 132-93-36</a></dd>
+            </div>
+            <div>
+              <dt>Почта</dt>
+              <dd><a href="mailto:kobugaenko@mail.ru">kobugaenko@mail.ru</a></dd>
+            </div>
+            <div>
+              <dt>Директор</dt>
+              <dd>Приходько Виктор Александрович</dd>
+            </div>
+          </dl>
+
+          <div class="map-box">
+            <div class="map-loading" id="map-loading">Загрузка карты ул. Мадояна, 86...</div>
+            <iframe
+              title="Карта проезда ЦБС Фортуна Ростов-на-Дону"
+              src="https://yandex.ru/map-widget/v1/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9C%D0%B0%D0%B4%D0%BE%D1%8F%D0%BD%D0%B0%2C%2086&z=16"
+              loading="lazy"
+              onload="document.getElementById('map-loading').style.display='none';">
+            </iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="requisites" class="footer">
+    <div class="container footer-row">
+      <div>
+        <strong>ООО «ЦБС „ФОРТУНА“»</strong>
+        <p>ИНН 6162090633 · ОГРН 1246100012850 · Дата регистрации 22.05.2024</p>
+        <p>344041, Ростовская область, г. Ростов-на-Дону, ул. Мадояна, д. 86</p>
+      </div>
+      <div class="footer-actions">
+        <button type="button" class="text-link" data-modal="privacy-modal">Политика персональных данных</button>
+        <button type="button" class="text-link" data-modal="offer-modal">Условия записи и оферта</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="privacy-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="privacy-h" hidden>
+    <div class="modal-card">
+      <div class="modal-top">
+        <h3 id="privacy-h">Политика обработки персональных данных</h3>
+        <button type="button" class="modal-x" data-close aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Оператор: ООО «Центр беспилотных систем „Фортуна“» (ИНН 6162090633, ОГРН 1246100012850, г. Ростов-на-Дону, ул. Мадояна, д. 86).</p>
+      <p>1. На сайте собираются только сведения, указанные пользователем добровольно в бланке записи (имя, телефон, выбранный курс и комментарий).</p>
+      <p>2. Данные используются исключительно для консультации по учебным программам и формирования групп.</p>
+      <p>3. Передача третьим лицам и рекламные рассылки не осуществляются. По вопросам удаления данных пишите на <a href="mailto:kobugaenko@mail.ru">kobugaenko@mail.ru</a>.</p>
+    </div>
+  </div>
+
+  <div id="offer-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="offer-h" hidden>
+    <div class="modal-card">
+      <div class="modal-top">
+        <h3 id="offer-h">Условия записи и публичная оферта</h3>
+        <button type="button" class="modal-x" data-close aria-label="Закрыть">&times;</button>
+      </div>
+      <p>1. Информация о программах носит справочный характер; точная стоимость, длительность и график занятий подтверждаются администратором центра.</p>
+      <p>2. Запись несовершеннолетних слушателей на очные курсы осуществляется при участии и согласии родителей или законных представителей.</p>
+      <p>3. Контактный телефон для справок: +7 (900) 132-93-36.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
